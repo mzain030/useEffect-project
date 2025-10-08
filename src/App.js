@@ -21,6 +21,10 @@ import LearnWebCam from './data/LearnWebCam';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import AgeCalculation from './data/AgeCalculation';
 import Countries from './data/ContriesList';
+import Gallery from './data/ImageGallery';
+import Students from './data/Students';
+
+
 // import Timer from './data/Counter';
 function App() {
 // const [user,setUser]=useState(userData);
@@ -42,21 +46,28 @@ fetchUser();
 
   return (
     <div className="App">
+      {/* <Students/> */}
+      <Webcamp/>
       {/* <AgeCalculation/> */}
-      <Countries/>
-      {/* <BrowserRouter>
-      <Routes>
-        <Route exact path='/' element={<Webcamp/>}></Route>
-          </Routes>
-          </BrowserRouter> */}
+      
+      {/* <Countries/> */}
+
+      {/* <BrowserRouter> */}
+      {/* <Routes> */}
+        {/* <Route exact path='/' element={<Webcamp/>}></Route> */}
+          {/* </Routes> */}
+          {/* </BrowserRouter> */}
+        
       {/* <LearnWebCam/> */}
       {/* <BgColorChange/> */}
       {/* <EveryClickBgChange/> */}
-      {/* <OnePlusUperAndTwoPlusNEcha/> */}
-      {/* <UsingHookRef/> */}
-      {/* <Counter/> */}
-      {/* <LearnUsestate/> */}
-      {/* <UsingRefHook/> */}
+      {/* <Gallery/> */}
+      {/* <OnePlusUperAndTwoPlusNEcha/>    
+      <UsingHookRef/>
+      <Counter/>    
+      
+      <LearnUsestate/>
+      <UsingRefHook/> */}
 {/* <SendProps/> */}
 {/* <RecievedProps/> */}
       {/* <Timer/>
@@ -79,7 +90,7 @@ fetchUser();
       })} */}
       {/* <button onClick={()=>setLoading(!loading)}>Check</button> */}
     
-    {/* <Webcamp/>y */}
+    {/* <Webcamp/> */}
     
     </div>
   

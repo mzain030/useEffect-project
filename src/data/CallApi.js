@@ -19,7 +19,11 @@ const CallApi = () => {
     },[])
   return (
     <div>
-
+         {data.map((item,index)=>{
+            return(
+                <h1>{item?.firstName}</h1>
+            )
+         })}
     </div>
   )
 }

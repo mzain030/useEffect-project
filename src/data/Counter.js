@@ -9,6 +9,6 @@ function Timer() {
     }, 1000);
   });
 
-  return <h1>I have rendered {count} times!</h1>;
+  return <h1>I have rendered Component {count} times!</h1>;
 }
 export default Timer;

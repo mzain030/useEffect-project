@@ -8,10 +8,10 @@ function EveryClickBgChange() {
   };
 
   return (
-    <div >
-      <header className="App-header" style={{ backgroundColor: backgroundColor}}>
+    <div className="App-header"  style={{ backgroundColor: backgroundColor}}>
+      {/* <header > */}
       <button onClick={handleClick}>Change Background Color</button>
-      </header>
+      {/* </header> */}
     </div>
   );
 }
